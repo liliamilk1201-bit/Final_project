@@ -28,3 +28,13 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+
+### Project ###
+target/
+.idea/
+*.class
+*.iml
+
+### Not part of the game ###
+AlgorithmsDataStructuresJava2026/
+ArrayList-/
