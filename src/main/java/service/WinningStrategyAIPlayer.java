@@ -10,6 +10,6 @@ public class WinningStrategyAIPlayer implements Player {
     }
     @Override
     public String getName() {
-        return "Computer (Hard)";
+        return "Комп'ютер (Тяжкий)";
     }
 }

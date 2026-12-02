@@ -18,6 +18,6 @@ public class RandomAIPlayer implements Player {
     }
     @Override
     public String getName() {
-        return "Computer (Easy)";
+        return "Комп'ютер (Легкий)";
     }
 }

@@ -14,7 +14,7 @@ public class ConsoleGameDisplay implements GameDisplay {
 
     @Override
     public void showWelcome() {
-        System.out.println("=== Вітаємо у грі Нім! ===");
+        System.out.println("= Вітаємо у грі Нім! =");
         System.out.println("Гравці по черзі беруть палички.");
     }
 
