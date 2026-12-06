@@ -14,8 +14,16 @@ public class ConsoleGameDisplay implements GameDisplay {
 
     @Override
     public void showWelcome() {
-        System.out.println("=== Вітаємо у грі Нім! ===");
+        System.out.println("= Вітаємо у грі Нім! =");
         System.out.println("Гравці по черзі беруть палички.");
+    }
+
+    // додано: реалізацію, HumanPlayer вже приймає ім'я в конструкторі, тому його не змінювала
+    @Override
+    public String askPlayerName() {
+        System.out.print("Введіть ваше ім'я: ");
+        String name = scanner.nextLine().trim();
+        return name.isEmpty() ? "Гравець" : name;
     }
 
     @Override
