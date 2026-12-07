@@ -18,14 +18,6 @@ public class ConsoleGameDisplay implements GameDisplay {
         System.out.println("Гравці по черзі беруть палички.");
     }
 
-    // додано: реалізацію, HumanPlayer вже приймає ім'я в конструкторі, тому його не змінювала
-    @Override
-    public String askPlayerName() {
-        System.out.print("Введіть ваше ім'я: ");
-        String name = scanner.nextLine().trim();
-        return name.isEmpty() ? "Гравець" : name;
-    }
-
     @Override
     public int askDifficulty() {
         System.out.println("Оберіть складність бота:");

@@ -7,12 +7,12 @@ import static org.junit.jupiter.api.Assertions.*;
 class RandomNameGeneratorTest {
     @Test
     void generatedNameIsNotBlank() {
-        assertFalse(new RandomNameGenerator().generateName().isBlank());
+        assertFalse(new RandomNameGenerator().getName().isBlank());
     }
     @Test
     void sameSeedGivesSameName() {
-        String a = new RandomNameGenerator(new Random(1)).generateName();
-        String b = new RandomNameGenerator(new Random(1)).generateName();
+        String a = new RandomNameGenerator(new Random(1)).getName();
+        String b = new RandomNameGenerator(new Random(1)).getName();
         assertEquals(a, b);
     }
     @Test

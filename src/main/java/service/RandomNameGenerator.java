@@ -13,7 +13,7 @@ public class RandomNameGenerator implements NameGenerator {
         this.random = random;
     }
     @Override
-    public String generateName() {
+    public String getName() {
         return NAMES.get(random.nextInt(NAMES.size()));
     }
 }

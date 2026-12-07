@@ -1,6 +1,7 @@
 import interfaces.GameDisplay;
 import interfaces.GameRules;
 import interfaces.NameGenerator;
+import service.HumanConsoleNameGenerator;
 import interfaces.Player;
 import model.GameState;
 import service.ConsoleGameDisplay;
@@ -15,13 +16,15 @@ public class Main {
     public static void main(String[] args) {
         GameDisplay display = new ConsoleGameDisplay();
         GameRules rules = new StandardGameRules();
-        NameGenerator nameGenerator = new RandomNameGenerator();
 
         GameState state = new GameState(15, 3);
 
+        NameGenerator humanNameGenerator = new HumanConsoleNameGenerator();
+        NameGenerator aiNameGenerator = new RandomNameGenerator();
+
         display.showWelcome();
-        String playerName = display.askPlayerName();
-        String aiName = nameGenerator.generateName();
+        String playerName = humanNameGenerator.getName();
+        String aiName = aiNameGenerator.getName();
 
         Player ai;
         while (true) {
